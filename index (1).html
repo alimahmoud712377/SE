@@ -66,6 +66,6 @@ document.getElementById("send").onclick = () => {
   location.href = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent("عايز أطلب:\n" + cart.map(x => "- " + x.n + " (" + price(x) + ")").join("\n"));
 };
 // صفحاتها: اكتب رابط الفيس والإنستا بين العلامتين
-const SOCIAL = {"تيك توك": "https://www.tiktok.com/@sesabry", "فيسبوك": "https://www.facebook.com/se.sabry.3", "إنستجرام": ""};
+const SOCIAL = {"تيك توك": "https://www.tiktok.com/@sesabry", "فيسبوك": "https://www.facebook.com/groups/579554961412662/", "إنستجرام": ""};
 for (const [n, u] of Object.entries(SOCIAL)) if (u) document.getElementById("social").insertAdjacentHTML("beforeend", `<a href="${u}" target="_blank" rel="noopener" style="display:inline-block;margin:0 4px 14px;padding:6px 20px;border-radius:30px;border:1px solid #d8b778;color:#d8b778;text-decoration:none;font-weight:700">${n}</a>`);
 </script></body></html>
